@@ -1,0 +1,6 @@
+{
+  "name": "PADILLA STUDIO",
+  "description": "Estudio creativo especializado en diseño gráfico, personalización de camisetas, diseños DTF y artes para impresión.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
